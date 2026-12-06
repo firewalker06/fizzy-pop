@@ -12,7 +12,7 @@ def minimum_version(actual, minimum, name)
   puts "#{name}=#{actual}"
 end
 
-minimum_version(RUBY_VERSION, "3.4.12", "Ruby")
+minimum_version(RUBY_VERSION, "4.0.10", "Ruby")
 minimum_version(JSON::VERSION, "2.19.2", "JSON")
 minimum_version(Zlib::VERSION, "3.2.3", "zlib")
 default_zlib = Gem::Specification.find_all_by_name("zlib").find(&:default_gem?)
